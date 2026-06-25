@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FreelanceHub — A Freelancing Marketplace (Java Swing)
 
 A desktop freelancing marketplace inspired by **Fiverr / Upwork**, built in **Java Swing**
@@ -106,3 +107,7 @@ default package, and run **`Main.java`**.
 ---
 
 *Built with Java Swing and Java 2D. No external libraries required.*
+=======
+# OBJECT-ORIENTED-PROGRAMMING-PROJECT
+A freelance project developed for a client, demonstrating real-world problem-solving, development practices, and project implementation.
+>>>>>>> a0836c0f71aee1f79f9e112deb728a08f1e5dbd0
